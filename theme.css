@@ -1,0 +1,40 @@
+/* Palette bleu, noir et rouge pour RDC Maison – Appart Rapide. */
+:root {
+  --ink: #101827;
+  --muted: #647084;
+  --green: #c6283d;
+  --green-dark: #a51d31;
+  --mint: #e8eef8;
+  --lime: #3973c6;
+  --paper: #f5f7fb;
+  --line: #e0e5ee;
+  --white: #fff;
+  --gold: #c6283d;
+  --shadow: 0 12px 35px rgba(16, 24, 39, .1);
+}
+
+body { color: var(--ink); background: var(--paper); }
+.splash, .toast { background: #101827; }
+.splash strong span, .tower-mark { color: #e33b4f; }
+.brand-mark, .small-primary, .primary-button, .trust-icon,
+.category-tile.selected > span, .category-tile:hover > span,
+.profile-avatar, .plan-icon { background: #c6283d; }
+.brand-name b, .eyebrow, .hero h1 span, .hero-trust,
+.link-button, .listing-price, .nav-item.active, .profile-tab.active,
+.consent a, .upload-label span { color: #c6283d; }
+.hero { background: linear-gradient(120deg, #e8eef8 0%, #f5f7fb 100%); }
+.hero-orbit { background: #d7e3f5; }
+.hero-house { color: #173a68; text-shadow: 0 13px 0 #b8c9e2; }
+.hero-sun { background: #c6283d; }
+.tag-two { color: #173a68; }
+.category-tile.selected, .category-tile:hover { border-color: #c6283d; background: #f8edf0; }
+.category-tile > span, .plan-icon, .profile-avatar { background: #e8eef8; color: #173a68; }
+.trust-strip { border-color: #d4ddeb; background: #edf2f9; }
+.vip-banner, .vip-hero { background: linear-gradient(120deg, #101827, #173a68); }
+.vip-banner .eyebrow, .vip-hero .eyebrow { color: #ef5969; }
+.light-button { background: #c6283d; color: #fff; }
+.field-grid input:focus, .field-grid select:focus, .field-grid textarea:focus { border-color: #3973c6; box-shadow: 0 0 0 3px rgba(57, 115, 198, .15); }
+.consent input { accent-color: #c6283d; }
+.badge { color: #173a68; }
+.nav-item.active { color: #c6283d; }
+.danger-button { border-color: #f0cbd1; color: #a51d31; }
