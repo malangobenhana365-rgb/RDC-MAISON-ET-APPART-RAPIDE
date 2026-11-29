@@ -1,1 +1,9 @@
-
+{
+  "name": "nia-rdc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototype mobile-first de petites annonces NIA RDC",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
