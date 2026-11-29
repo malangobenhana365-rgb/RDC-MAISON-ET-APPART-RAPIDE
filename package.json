@@ -1,8 +1,8 @@
 {
-  "name": "nia-rdc",
+  "name": "rdc-maison-appart-rapide",
   "version": "1.0.0",
   "private": true,
-  "description": "Prototype mobile-first de petites annonces NIA RDC",
+  "description": "Prototype mobile-first de recherche et publication de logements en RDC",
   "scripts": {
     "start": "node server.js"
   }

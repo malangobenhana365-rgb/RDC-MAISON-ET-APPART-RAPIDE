@@ -18,4 +18,4 @@ http.createServer((request, response) => {
     response.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff' });
     response.end(content);
   });
-}).listen(port, () => console.log(`NIA RDC disponible sur http://localhost:${port}`));
+}).listen(port, () => console.log(`RDC Maison – Appart Rapide disponible sur http://localhost:${port}`));
