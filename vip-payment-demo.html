@@ -7,14 +7,15 @@
   <title>Formulaire VIP — RDC Maison</title>
   <style>
     :root{color-scheme:dark;--bg:#080d18;--panel:#101a2b;--text:#f3f6ff;--muted:#9aa8c2;--blue:#2583ff;--blue2:#52a4ff;--red:#ff3b4f;--line:rgba(144,173,220,.18)}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:30px 15px 65px;background:radial-gradient(ellipse at 12% 0%,rgba(28,91,177,.2),transparent 34rem),radial-gradient(ellipse at 95% 35%,rgba(159,27,49,.12),transparent 28rem),var(--bg);color:var(--text);font:15px/1.5 'DM Sans',system-ui,sans-serif}main{width:min(820px,100%);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}.brand{font-weight:800;font-size:18px}.brand b,h1 span{color:var(--blue2)}.demo{padding:7px 11px;border:1px solid rgba(255,59,79,.35);border-radius:99px;color:#ff8792;background:rgba(255,59,79,.08);font-size:10px;font-weight:800;letter-spacing:.07em}h1{margin:0 0 8px;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.04em}.intro{margin:0 0 25px;color:var(--muted)}.panel{padding:clamp(18px,4vw,30px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(17,28,46,.97),rgba(12,19,32,.97));box-shadow:0 18px 55px rgba(0,0,0,.32)}.step{margin:0 0 12px;color:var(--blue2);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.plans,.methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:24px}.plan,.method{position:relative;display:flex;gap:10px;align-items:flex-start;padding:15px;border:1px solid var(--line);border-radius:13px;background:#0b1423;cursor:pointer;transition:.2s}.plan:has(input:checked),.method:has(input:checked){border-color:var(--blue);background:rgba(37,131,255,.1);box-shadow:0 0 0 2px rgba(37,131,255,.1)}.plan input,.method input{margin-top:4px;accent-color:var(--blue)}.plan strong,.method strong{display:block;font-size:15px}.plan small,.method small{display:block;color:var(--muted);font-size:12px}.price{display:block;margin-top:8px;color:var(--blue2);font-weight:800}.section{padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{color:#cbd6e8;font-size:12px;font-weight:700}.field input,.field select{width:100%;min-height:45px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;outline:0;background:#080f1c;color:var(--text)}.field input:focus,.field select:focus{border-color:var(--blue2);box-shadow:0 0 0 3px rgba(37,131,255,.13)}.field input::placeholder{color:#71809a}.hidden{display:none!important}.notice{margin:20px 0;padding:13px 15px;border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(255,59,79,.07);color:#c0cada;font-size:12px}.summary{display:flex;justify-content:space-between;gap:14px;margin:18px 0;padding:15px;border:1px solid var(--line);border-radius:12px;background:#0b1423}.summary span{color:var(--muted)}.summary strong{color:var(--blue2)}button{font:inherit;cursor:pointer}.pay{width:100%;min-height:48px;border:1px solid rgba(82,164,255,.45);border-radius:11px;background:linear-gradient(135deg,#1974e8,#1354b2);color:white;font-weight:800;box-shadow:0 8px 22px rgba(20,103,220,.2)}.pay:hover{filter:brightness(1.12);transform:translateY(-1px)}.back{display:inline-block;margin-top:17px;color:var(--blue2);text-decoration:none;font-size:13px}.back:hover{text-decoration:underline}.result{display:none;margin-top:18px;padding:17px;border:1px solid rgba(82,164,255,.35);border-radius:12px;background:rgba(37,131,255,.1)}.result.show{display:block}.result.error{border-color:rgba(255,59,79,.45);background:rgba(255,59,79,.08)}.result strong{display:block;margin-bottom:4px;color:#8ebeff}.result.error strong{color:#ff8792}.result p{margin:0;color:#c2cde0;font-size:13px}@media(max-width:560px){body{padding:20px 13px 50px}.plans,.methods{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.top{align-items:flex-start;flex-direction:column;margin-bottom:22px}.summary{font-size:13px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:30px 15px 65px;background:radial-gradient(ellipse at 12% 0%,rgba(28,91,177,.2),transparent 34rem),radial-gradient(ellipse at 95% 35%,rgba(159,27,49,.12),transparent 28rem),var(--bg);color:var(--text);font:15px/1.5 'DM Sans',system-ui,sans-serif}main{width:min(900px,100%);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}.brand{font-weight:800;font-size:18px}.brand b,h1 span{color:var(--blue2)}.demo{padding:7px 11px;border:1px solid rgba(255,59,79,.35);border-radius:99px;color:#ff8792;background:rgba(255,59,79,.08);font-size:10px;font-weight:800;letter-spacing:.07em}h1{margin:0 0 8px;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.04em}.intro{margin:0 0 25px;color:var(--muted)}.panel{padding:clamp(18px,4vw,30px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(17,28,46,.97),rgba(12,19,32,.97));box-shadow:0 18px 55px rgba(0,0,0,.32);margin-bottom:20px}.step{margin:0 0 12px;color:var(--blue2);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.plans,.methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:24px}.plan,.method{position:relative;display:flex;gap:10px;align-items:flex-start;padding:15px;border:1px solid var(--line);border-radius:13px;background:#0b1423;cursor:pointer;transition:.2s}.plan:has(input:checked),.method:has(input:checked){border-color:var(--blue);background:rgba(37,131,255,.1);box-shadow:0 0 0 2px rgba(37,131,255,.1)}.plan input,.method input{margin-top:4px;accent-color:var(--blue)}.plan strong,.method strong{display:block;font-size:15px}.plan small,.method small{display:block;color:var(--muted);font-size:12px}.price{display:block;margin-top:8px;color:var(--blue2);font-weight:800}.section{padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{color:#cbd6e8;font-size:12px;font-weight:700}.field input,.field select,.field textarea{width:100%;min-height:45px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;outline:0;background:#080f1c;color:var(--text)}.field textarea{min-height:110px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue2);box-shadow:0 0 0 3px rgba(37,131,255,.13)}.field input::placeholder,.field textarea::placeholder{color:#71809a}.hidden{display:none!important}.notice{margin:20px 0;padding:13px 15px;border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(255,59,79,.07);color:#c0cada;font-size:12px}.summary{display:flex;justify-content:space-between;gap:14px;margin:18px 0;padding:15px;border:1px solid var(--line);border-radius:12px;background:#0b1423}.summary span{color:var(--muted)}.summary strong{color:var(--blue2)}button{font:inherit;cursor:pointer}.pay{width:100%;min-height:48px;border:1px solid rgba(82,164,255,.45);border-radius:11px;background:linear-gradient(135deg,#1974e8,#1354b2);color:white;font-weight:800;box-shadow:0 8px 22px rgba(20,103,220,.2)}.pay:hover{filter:brightness(1.12);transform:translateY(-1px)}.back{display:inline-block;margin-top:17px;color:var(--blue2);text-decoration:none;font-size:13px}.back:hover{text-decoration:underline}.result{display:none;margin-top:18px;padding:17px;border:1px solid rgba(82,164,255,.35);border-radius:12px;background:rgba(37,131,255,.1)}.result.show{display:block}.result.error{border-color:rgba(255,59,79,.45);background:rgba(255,59,79,.08)}.result strong{display:block;margin-bottom:4px;color:#8ebeff}.result.error strong{color:#ff8792}.result p{margin:0;color:#c2cde0;font-size:13px}.demo-success{padding:15px;border:1px solid rgba(82,164,255,.35);border-radius:12px;color:#c2d8fa;background:rgba(37,131,255,.1);margin-bottom:18px}.publish-form h2{margin:0 0 8px;font-size:22px}.publish-form>p{margin:0 0 22px;color:var(--muted);font-size:13px}.submit-publication{margin-top:20px}.published-result{display:none;margin-top:15px;padding:15px;border:1px solid rgba(82,164,255,.35);border-radius:12px;background:rgba(37,131,255,.1)}.published-result.show{display:block}.published-result strong{color:#8ebeff}.published-result p{margin:5px 0 0;color:#c2cde0;font-size:13px}@media(max-width:560px){body{padding:20px 13px 50px}.plans,.methods{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.top{align-items:flex-start;flex-direction:column;margin-bottom:22px}.summary{font-size:13px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
   <main>
     <header class="top"><div class="brand">RDC Maison <b>VIP</b></div><span class="demo">DÉMO — AUCUN PAIEMENT RÉEL</span></header>
     <h1 id="page-title">Formulaire <span>VIP</span></h1>
-    <p class="intro" id="page-intro">Sélectionnez une formule pour afficher le formulaire correspondant, puis testez le paiement simulé.</p>
+    <p class="intro" id="page-intro">Choisissez VIP Maison/Appartement ou VIP Hôtel. Après la simulation de paiement, le formulaire complet de publication s’affichera.</p>
+
     <form class="panel" id="payment-form" novalidate>
       <p class="step">01 · Choisir la formule VIP</p>
       <div class="plans">
@@ -22,23 +23,21 @@
         <label class="plan"><input type="radio" name="plan" value="hotel" data-price="10 USD"><span><strong>VIP Hôtel</strong><small>Formulaire dédié aux hôtels, motels et hébergements</small><span class="price">10 USD / 30 jours</span></span></label>
       </div>
       <section id="property-section" class="section hidden">
-        <p class="step">02 · Informations du logement</p>
+        <p class="step">02 · Informations pour la simulation</p>
         <div class="fields">
           <div class="field full"><label for="property-title">Titre de l’annonce</label><input id="property-title" name="property-title" placeholder="Ex. Maison avec jardin à Gombe"></div>
           <div class="field"><label for="property-type">Type de logement</label><select id="property-type" name="property-type"><option>Maison</option><option>Appartement</option><option>Studio</option><option>Autre</option></select></div>
           <div class="field"><label for="property-city">Ville</label><input id="property-city" name="property-city" placeholder="Ex. Kinshasa"></div>
-          <div class="field"><label for="property-phone">Téléphone de contact (fictif)</label><input id="property-phone" name="property-phone" type="tel" autocomplete="off" placeholder="Ex. +243 000 000 000"></div>
-          <div class="field"><label for="property-reference">Référence de l’annonce (facultatif)</label><input id="property-reference" name="property-reference" placeholder="Ex. DEMO-001"></div>
+          <div class="field"><label for="property-phone">Téléphone fictif</label><input id="property-phone" name="property-phone" type="tel" autocomplete="off" placeholder="Ex. +243 000 000 000"></div>
         </div>
       </section>
       <section id="hotel-section" class="section hidden">
-        <p class="step">02 · Informations de l’hôtel</p>
+        <p class="step">02 · Informations pour la simulation</p>
         <div class="fields">
           <div class="field full"><label for="hotel-name">Nom de l’établissement</label><input id="hotel-name" name="hotel-name" placeholder="Ex. Hôtel du Lac (démo)"></div>
           <div class="field"><label for="hotel-type">Type d’établissement</label><select id="hotel-type" name="hotel-type"><option>Hôtel</option><option>Motel</option><option>Auberge</option><option>Lodge</option><option>Autre hébergement</option></select></div>
           <div class="field"><label for="hotel-city">Ville</label><input id="hotel-city" name="hotel-city" placeholder="Ex. Goma"></div>
-          <div class="field"><label for="room-count">Nombre de chambres</label><input id="room-count" name="room-count" type="number" min="1" placeholder="Ex. 12"></div>
-          <div class="field"><label for="hotel-phone">Téléphone de contact (fictif)</label><input id="hotel-phone" name="hotel-phone" type="tel" autocomplete="off" placeholder="Ex. +243 000 000 000"></div>
+          <div class="field"><label for="hotel-phone">Téléphone fictif</label><input id="hotel-phone" name="hotel-phone" type="tel" autocomplete="off" placeholder="Ex. +243 000 000 000"></div>
         </div>
       </section>
       <section class="section">
@@ -52,17 +51,64 @@
           <div class="field"><label for="mobile-number">Numéro fictif</label><input id="mobile-number" name="mobile-number" type="tel" autocomplete="off" placeholder="Ex. +243 000 000 000"></div>
         </div>
         <div class="fields hidden" id="card-fields">
-          <div class="field full"><label for="card-name">Nom fictif affiché sur la carte</label><input id="card-name" name="card-name" autocomplete="off" placeholder="Nom de démonstration"></div>
+          <div class="field full"><label for="card-name">Nom fictif sur la carte</label><input id="card-name" name="card-name" autocomplete="off" placeholder="Nom de démonstration"></div>
           <div class="field full"><label for="card-number">Numéro de carte de test</label><input id="card-number" name="card-number" inputmode="numeric" autocomplete="off" maxlength="19" placeholder="4242 4242 4242 4242"></div>
           <div class="field"><label for="expiry">Expiration fictive</label><input id="expiry" name="expiry" autocomplete="off" placeholder="MM/AA" maxlength="5"></div>
           <div class="field"><label for="cvv">Cryptogramme fictif</label><input id="cvv" name="cvv" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="123"></div>
         </div>
       </section>
-      <div class="notice"><strong>Démo locale uniquement.</strong> Aucun paiement n’est envoyé ou débité, aucune annonce n’est publiée. Utilisez uniquement des valeurs fictives, jamais vos vraies informations bancaires ou votre vrai numéro.</div>
+      <div class="notice"><strong>Démo locale uniquement.</strong> Aucun débit ni paiement réel. Utilisez des valeurs fictives, jamais vos vraies informations bancaires ou votre vrai numéro.</div>
       <div class="summary"><span>Formule sélectionnée</span><strong id="summary-price">—</strong></div>
-      <button class="pay" type="submit">Simuler le paiement</button>
+      <button class="pay" type="submit">Simuler le paiement et continuer</button>
       <div class="result" id="result" role="status" aria-live="polite"></div>
     </form>
+
+    <section class="panel publish-form hidden" id="publication-section">
+      <p class="step">04 · Publication VIP</p>
+      <h2 id="publication-title">Compléter votre annonce</h2>
+      <p>Après ce formulaire, la démonstration affichera un récapitulatif. L’annonce ne sera pas publiée sur un serveur.</p>
+      <form id="publication-form">
+        <div id="property-publication" class="hidden">
+          <div class="fields">
+            <div class="field full"><label for="pub-property-title">Titre de l’annonce *</label><input id="pub-property-title" name="pub-property-title" required placeholder="Ex. Appartement lumineux avec terrasse"></div>
+            <div class="field"><label for="pub-property-kind">Type de logement *</label><select id="pub-property-kind" name="pub-property-kind"><option>Maison</option><option>Appartement</option><option>Studio</option><option>Autre</option></select></div>
+            <div class="field"><label for="pub-property-price">Prix mensuel *</label><input id="pub-property-price" name="pub-property-price" type="number" min="1" required placeholder="Ex. 450"></div>
+            <div class="field"><label for="pub-property-currency">Devise</label><select id="pub-property-currency" name="pub-property-currency"><option>USD</option><option>FC</option></select></div>
+            <div class="field"><label for="pub-property-deposit">Caution</label><input id="pub-property-deposit" name="pub-property-deposit" type="number" min="0" placeholder="Montant"></div>
+            <div class="field"><label for="pub-property-province">Province *</label><input id="pub-property-province" name="pub-property-province" required placeholder="Ex. Kinshasa"></div>
+            <div class="field"><label for="pub-property-city">Ville *</label><input id="pub-property-city" name="pub-property-city" required placeholder="Ex. Kinshasa"></div>
+            <div class="field"><label for="pub-property-commune">Commune</label><input id="pub-property-commune" name="pub-property-commune" placeholder="Ex. Gombe"></div>
+            <div class="field"><label for="pub-property-district">Quartier</label><input id="pub-property-district" name="pub-property-district" placeholder="Ex. Centre-ville"></div>
+            <div class="field"><label for="pub-property-phone">Téléphone de contact (fictif) *</label><input id="pub-property-phone" name="pub-property-phone" type="tel" required placeholder="Ex. +243 000 000 000"></div>
+            <div class="field"><label for="pub-property-bedrooms">Chambres</label><input id="pub-property-bedrooms" name="pub-property-bedrooms" type="number" min="0" placeholder="0"></div>
+            <div class="field"><label for="pub-property-bathrooms">Salles de bain</label><input id="pub-property-bathrooms" name="pub-property-bathrooms" type="number" min="0" placeholder="0"></div>
+            <div class="field full"><label for="pub-property-features">Caractéristiques</label><input id="pub-property-features" name="pub-property-features" placeholder="Parking, jardin, eau…"></div>
+            <div class="field full"><label for="pub-property-description">Description *</label><textarea id="pub-property-description" name="pub-property-description" required placeholder="Décrivez le logement et les conditions de location…"></textarea></div>
+            <div class="field full"><label for="pub-property-photos">Photos (simulation locale)</label><input id="pub-property-photos" name="pub-property-photos" type="file" accept="image/*" multiple><small>Les fichiers ne sont pas envoyés.</small></div>
+          </div>
+        </div>
+        <div id="hotel-publication" class="hidden">
+          <div class="fields">
+            <div class="field full"><label for="pub-hotel-name">Nom de l’établissement *</label><input id="pub-hotel-name" name="pub-hotel-name" required placeholder="Ex. Hôtel du Lac"></div>
+            <div class="field"><label for="pub-hotel-kind">Type d’établissement *</label><select id="pub-hotel-kind" name="pub-hotel-kind"><option>Hôtel</option><option>Motel</option><option>Auberge</option><option>Lodge</option><option>Autre</option></select></div>
+            <div class="field"><label for="pub-hotel-rooms">Nombre de chambres *</label><input id="pub-hotel-rooms" name="pub-hotel-rooms" type="number" min="1" required placeholder="Ex. 12"></div>
+            <div class="field"><label for="pub-hotel-province">Province *</label><input id="pub-hotel-province" name="pub-hotel-province" required placeholder="Ex. Nord-Kivu"></div>
+            <div class="field"><label for="pub-hotel-city">Ville *</label><input id="pub-hotel-city" name="pub-hotel-city" required placeholder="Ex. Goma"></div>
+            <div class="field full"><label for="pub-hotel-address">Adresse / quartier *</label><input id="pub-hotel-address" name="pub-hotel-address" required placeholder="Adresse, commune ou quartier"></div>
+            <div class="field"><label for="pub-hotel-price">Prix par nuit *</label><input id="pub-hotel-price" name="pub-hotel-price" type="number" min="1" required placeholder="Ex. 50"></div>
+            <div class="field"><label for="pub-hotel-currency">Devise</label><select id="pub-hotel-currency" name="pub-hotel-currency"><option>USD</option><option>FC</option></select></div>
+            <div class="field"><label for="pub-hotel-phone">Téléphone de contact (fictif) *</label><input id="pub-hotel-phone" name="pub-hotel-phone" type="tel" required placeholder="Ex. +243 000 000 000"></div>
+            <div class="field"><label for="pub-hotel-email">Courriel (facultatif)</label><input id="pub-hotel-email" name="pub-hotel-email" type="email" placeholder="hotel@example.test"></div>
+            <div class="field full"><label for="pub-hotel-amenities">Services et équipements</label><input id="pub-hotel-amenities" name="pub-hotel-amenities" placeholder="Wi-Fi, restaurant, parking…"></div>
+            <div class="field full"><label for="pub-hotel-description">Description *</label><textarea id="pub-hotel-description" name="pub-hotel-description" required placeholder="Présentez l’établissement, les chambres et les services…"></textarea></div>
+            <div class="field full"><label for="pub-hotel-photos">Photos (simulation locale)</label><input id="pub-hotel-photos" name="pub-hotel-photos" type="file" accept="image/*" multiple><small>Les fichiers ne sont pas envoyés.</small></div>
+          </div>
+        </div>
+        <div class="notice"><strong>Simulation uniquement.</strong> Les champs servent à vérifier le formulaire. Rien n’est enregistré, transmis ou publié.</div>
+        <button class="pay submit-publication" type="submit">Vérifier le formulaire de publication</button>
+        <div class="published-result" id="published-result" role="status" aria-live="polite"></div>
+      </form>
+    </section>
     <a class="back" href="index.html#vip">← Retour à RDC Maison</a>
   </main>
   <script>
@@ -73,6 +119,9 @@
     const mobileFields=document.getElementById('mobile-fields');
     const cardFields=document.getElementById('card-fields');
     const summary=document.getElementById('summary-price');
+    const publicationSection=document.getElementById('publication-section');
+    const propertyPublication=document.getElementById('property-publication');
+    const hotelPublication=document.getElementById('hotel-publication');
     const params=new URLSearchParams(location.search);
     const initialPlan=['real-estate','hotel'].includes(params.get('plan'))?params.get('plan'):null;
     function updateView(){
@@ -84,13 +133,14 @@
       cardFields.classList.toggle('hidden',method!=='card');
       summary.textContent=form.querySelector('input[name="plan"]:checked')?.dataset.price||'—';
       document.getElementById('page-title').innerHTML=plan==='hotel'?'Formulaire VIP <span>Hôtel</span>':plan==='real-estate'?'Formulaire VIP <span>Maison / Appartement</span>':'Formulaire <span>VIP</span>';
-      document.getElementById('page-intro').textContent=plan==='hotel'?'Renseignez les informations de l’établissement puis testez le paiement hôtel simulé.':plan==='real-estate'?'Renseignez les informations du logement puis testez le paiement immobilier simulé.':'Choisissez une formule pour afficher le formulaire correspondant et tester le paiement simulé.';
+      document.getElementById('page-intro').textContent=plan==='hotel'?'Renseignez les informations de l’établissement et le paiement fictif. Après validation, le formulaire complet de publication hôtel s’affichera.':plan==='real-estate'?'Renseignez les informations et le paiement fictif. Après validation, le formulaire complet de publication maison/appartement s’affichera.':'Choisissez une formule pour continuer.';
       result.className='result';result.innerHTML='';
+      if(!publicationSection.classList.contains('hidden')){publicationSection.classList.add('hidden');document.getElementById('publication-form').reset();document.getElementById('published-result').classList.remove('show')}
     }
     if(initialPlan){const radio=form.querySelector(`input[name="plan"][value="${initialPlan}"]`);if(radio)radio.checked=true;}
     form.addEventListener('change',updateView);
-    document.getElementById('card-number').addEventListener('input',event=>{const digits=event.target.value.replace(/\D/g,'').slice(0,16);event.target.value=digits.replace(/(.{4})/g,'$1 ').trim();});
-    document.getElementById('expiry').addEventListener('input',event=>{const digits=event.target.value.replace(/\D/g,'').slice(0,4);event.target.value=digits.length>2?`${digits.slice(0,2)}/${digits.slice(2)}`:digits;});
+    document.getElementById('card-number').addEventListener('input',event=>{const digits=event.target.value.replace(/\D/g,'').slice(0,16);event.target.value=digits.replace(/(.{4})/g,'$1 ').trim()});
+    document.getElementById('expiry').addEventListener('input',event=>{const digits=event.target.value.replace(/\D/g,'').slice(0,4);event.target.value=digits.length>2?`${digits.slice(0,2)}/${digits.slice(2)}`:digits});
     form.addEventListener('submit',event=>{
       event.preventDefault();
       const plan=form.querySelector('input[name="plan"]:checked')?.value;
@@ -102,7 +152,27 @@
       if(method==='mobile'&&document.getElementById('mobile-number').value.trim().length<7)missing.push('saisir un numéro Mobile Money fictif (7 caractères minimum)');
       if(method==='card'&&document.getElementById('card-number').value.replace(/\D/g,'').length<12)missing.push('saisir un numéro de carte fictif (ex. 4242 4242 4242 4242)');
       result.className=`result show${missing.length?' error':''}`;
-      result.innerHTML=missing.length?`<strong>Formulaire à compléter</strong><p>Veuillez ${missing.join(' et ')}.</p>`:'<strong>Simulation terminée ✓</strong><p>Le formulaire sélectionné a été testé. Aucun paiement, débit, transfert ou publication n’a eu lieu.</p>';
+      if(missing.length){result.innerHTML=`<strong>Formulaire à compléter</strong><p>Veuillez ${missing.join(' et ')}.</p>`;return}
+      result.innerHTML='<strong>Paiement simulé avec succès ✓</strong><p>Aucun débit n’a été effectué. Vous pouvez maintenant compléter le formulaire de publication VIP ci-dessous.</p>';
+      publicationSection.classList.remove('hidden');
+      propertyPublication.classList.toggle('hidden',plan!=='real-estate');
+      hotelPublication.classList.toggle('hidden',plan!=='hotel');
+      document.getElementById('publication-title').textContent=plan==='hotel'?'Publier l’annonce VIP de votre hôtel':'Publier l’annonce VIP de votre maison / appartement';
+      document.getElementById('published-result').classList.remove('show');
+      publicationSection.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    document.getElementById('publication-form').addEventListener('submit',event=>{
+      event.preventDefault();
+      const plan=form.querySelector('input[name="plan"]:checked')?.value;
+      const section=plan==='hotel'?hotelPublication:propertyPublication;
+      const required=section.querySelectorAll('[required]');
+      let firstMissing=null;
+      required.forEach(input=>{if(!input.value.trim()&&!firstMissing)firstMissing=input});
+      const output=document.getElementById('published-result');
+      output.classList.add('show');
+      if(firstMissing){firstMissing.focus();output.innerHTML='<strong>Champs obligatoires à compléter.</strong><p>Complétez les champs marqués d’un astérisque pour terminer la vérification de la démo.</p>';return}
+      const title=plan==='hotel'?document.getElementById('pub-hotel-name').value:document.getElementById('pub-property-title').value;
+      output.innerHTML=`<strong>Formulaire de publication vérifié ✓</strong><p>« ${title.replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))} » est prêt dans cette simulation. Rien n’a été envoyé ni publié.</p>`;
     });
     updateView();
   </script>
